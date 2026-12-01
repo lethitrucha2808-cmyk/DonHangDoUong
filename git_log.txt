@@ -1,0 +1,132 @@
+﻿================================================================================
+                   FDT AGENT - LOCAL GIT COMMIT LOG HISTORY                     
+================================================================================
+ExportedAt: 2026-12-01 00:55:29 UTC
+
+--- CONTRIBUTORS SUMMARY ---
+4	Lê Thị Trúc Hạ (2415053122314) <2415053122314@fdt.ute.udn.vn>
+
+--- MACHINE READABLE COMMITS ---
+COMMIT_ROW|6a784b7bcad050b9118ded2fc3ad9f87ee7b2edf|6a784b7|Lê Thị Trúc Hạ (2415053122314)|2415053122314@fdt.ute.udn.vn|Lê Thị Trúc Hạ (2415053122314)|2415053122314@fdt.ute.udn.vn|2026-12-01T07:55:29+07:00|FDT Agent Auto-Commit [07:55:28]: Nộp bài cưỡng chế do vi phạm quy chế: Sao chép từ trang không được phép: https://github.com/lethitrucha2808-cmyk/DonHangDoUong (chrome). Mỗi lần sao chép tính 1 vi phạm, kể cả chưa dán.
+COMMIT_ROW|87ff4c15cdf313fdfe37bf8623774b7415857f18|87ff4c1|Lê Thị Trúc Hạ (2415053122314)|2415053122314@fdt.ute.udn.vn|Lê Thị Trúc Hạ (2415053122314)|2415053122314@fdt.ute.udn.vn|2026-12-01T07:41:06+07:00|Khoi tao project
+COMMIT_ROW|a94db859867110cd85b6757b3792f1c6439433c6|a94db85|Lê Thị Trúc Hạ (2415053122314)|2415053122314@fdt.ute.udn.vn|Lê Thị Trúc Hạ (2415053122314)|2415053122314@fdt.ute.udn.vn|2026-12-01T07:33:35+07:00|FDT Agent Autosave [07:33:35]: Tự động sao lưu tiến độ làm bài định kỳ
+COMMIT_ROW|a8ca8012d6c789e54301fc7d02fc3001a8727f8f|a8ca801|Lê Thị Trúc Hạ (2415053122314)|2415053122314@fdt.ute.udn.vn|Lê Thị Trúc Hạ (2415053122314)|2415053122314@fdt.ute.udn.vn|2026-12-01T07:27:56+07:00|FDT Agent: Initialized local project repository
+
+--- DETAILED COMMIT HISTORY WITH FILE STATS ---
+commit 6a784b7bcad050b9118ded2fc3ad9f87ee7b2edf
+Author:     Lê Thị Trúc Hạ (2415053122314) <2415053122314@fdt.ute.udn.vn>
+AuthorDate: Tue Dec 1 07:55:29 2026 +0700
+Commit:     Lê Thị Trúc Hạ (2415053122314) <2415053122314@fdt.ute.udn.vn>
+CommitDate: Tue Dec 1 07:55:29 2026 +0700
+
+    FDT Agent Auto-Commit [07:55:28]: Nộp bài cưỡng chế do vi phạm quy chế: Sao chép từ trang không được phép: https://github.com/lethitrucha2808-cmyk/DonHangDoUong (chrome). Mỗi lần sao chép tính 1 vi phạm, kể cả chưa dán.
+
+ gradle/gradle-daemon-jvm.properties | 12 ++++++++++++
+ local.properties                    | 10 ++++++++++
+ 2 files changed, 22 insertions(+)
+
+commit 87ff4c15cdf313fdfe37bf8623774b7415857f18
+Author:     Lê Thị Trúc Hạ (2415053122314) <2415053122314@fdt.ute.udn.vn>
+AuthorDate: Tue Dec 1 07:41:06 2026 +0700
+Commit:     Lê Thị Trúc Hạ (2415053122314) <2415053122314@fdt.ute.udn.vn>
+CommitDate: Tue Dec 1 07:41:06 2026 +0700
+
+    Khoi tao project
+
+ app/.gitignore                                     |   1 +
+ app/build.gradle.kts                               |  43 ++++
+ .../ExampleInstrumentedTest.kt                     |  24 ++
+ app/src/main/AndroidManifest.xml                   |  26 +++
+ .../a126lttd01_act85_2415053122314/MainActivity.kt |  20 ++
+ app/src/main/keepRules/rules.keep                  |  12 +
+ .../main/res/drawable/ic_launcher_background.xml   | 170 ++++++++++++++
+ .../main/res/drawable/ic_launcher_foreground.xml   |  30 +++
+ app/src/main/res/layout/activity_main.xml          |  19 ++
+ app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml |   6 +
+ .../res/mipmap-anydpi-v26/ic_launcher_round.xml    |   6 +
+ app/src/main/res/mipmap-hdpi/ic_launcher.webp      | Bin 0 -> 1404 bytes
+ .../main/res/mipmap-hdpi/ic_launcher_round.webp    | Bin 0 -> 2898 bytes
+ app/src/main/res/mipmap-mdpi/ic_launcher.webp      | Bin 0 -> 982 bytes
+ .../main/res/mipmap-mdpi/ic_launcher_round.webp    | Bin 0 -> 1772 bytes
+ app/src/main/res/mipmap-xhdpi/ic_launcher.webp     | Bin 0 -> 1900 bytes
+ .../main/res/mipmap-xhdpi/ic_launcher_round.webp   | Bin 0 -> 3918 bytes
+ app/src/main/res/mipmap-xxhdpi/ic_launcher.webp    | Bin 0 -> 2884 bytes
+ .../main/res/mipmap-xxhdpi/ic_launcher_round.webp  | Bin 0 -> 5914 bytes
+ app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp   | Bin 0 -> 3844 bytes
+ .../main/res/mipmap-xxxhdpi/ic_launcher_round.webp | Bin 0 -> 7778 bytes
+ app/src/main/res/values-night/themes.xml           |   7 +
+ app/src/main/res/values/colors.xml                 |   5 +
+ app/src/main/res/values/strings.xml                |   3 +
+ app/src/main/res/values/themes.xml                 |   9 +
+ app/src/main/res/xml/backup_rules.xml              |  13 ++
+ app/src/main/res/xml/data_extraction_rules.xml     |  19 ++
+ .../ExampleUnitTest.kt                             |  17 ++
+ build.gradle.kts                                   |   4 +
+ gradle.properties                                  |  19 ++
+ gradle/libs.versions.toml                          |  24 ++
+ gradle/wrapper/gradle-wrapper.jar                  | Bin 0 -> 45457 bytes
+ gradle/wrapper/gradle-wrapper.properties           |   9 +
+ gradlew                                            | 251 +++++++++++++++++++++
+ gradlew.bat                                        |  94 ++++++++
+ settings.gradle.kts                                |  26 +++
+ 36 files changed, 857 insertions(+)
+
+commit a94db859867110cd85b6757b3792f1c6439433c6
+Author:     Lê Thị Trúc Hạ (2415053122314) <2415053122314@fdt.ute.udn.vn>
+AuthorDate: Tue Dec 1 07:33:35 2026 +0700
+Commit:     Lê Thị Trúc Hạ (2415053122314) <2415053122314@fdt.ute.udn.vn>
+CommitDate: Tue Dec 1 07:33:35 2026 +0700
+
+    FDT Agent Autosave [07:33:35]: Tự động sao lưu tiến độ làm bài định kỳ
+
+ app/.gitignore                                     |   1 +
+ app/build.gradle.kts                               |  43 ++++
+ .../ExampleInstrumentedTest.kt                     |  24 ++
+ app/src/main/AndroidManifest.xml                   |  26 +++
+ .../a126lttd01_act85_2415053122314/MainActivity.kt |  20 ++
+ app/src/main/keepRules/rules.keep                  |  12 +
+ .../main/res/drawable/ic_launcher_background.xml   | 170 ++++++++++++++
+ .../main/res/drawable/ic_launcher_foreground.xml   |  30 +++
+ app/src/main/res/layout/activity_main.xml          |  19 ++
+ app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml |   6 +
+ .../res/mipmap-anydpi-v26/ic_launcher_round.xml    |   6 +
+ app/src/main/res/mipmap-hdpi/ic_launcher.webp      | Bin 0 -> 1404 bytes
+ .../main/res/mipmap-hdpi/ic_launcher_round.webp    | Bin 0 -> 2898 bytes
+ app/src/main/res/mipmap-mdpi/ic_launcher.webp      | Bin 0 -> 982 bytes
+ .../main/res/mipmap-mdpi/ic_launcher_round.webp    | Bin 0 -> 1772 bytes
+ app/src/main/res/mipmap-xhdpi/ic_launcher.webp     | Bin 0 -> 1900 bytes
+ .../main/res/mipmap-xhdpi/ic_launcher_round.webp   | Bin 0 -> 3918 bytes
+ app/src/main/res/mipmap-xxhdpi/ic_launcher.webp    | Bin 0 -> 2884 bytes
+ .../main/res/mipmap-xxhdpi/ic_launcher_round.webp  | Bin 0 -> 5914 bytes
+ app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp   | Bin 0 -> 3844 bytes
+ .../main/res/mipmap-xxxhdpi/ic_launcher_round.webp | Bin 0 -> 7778 bytes
+ app/src/main/res/values-night/themes.xml           |   7 +
+ app/src/main/res/values/colors.xml                 |   5 +
+ app/src/main/res/values/strings.xml                |   3 +
+ app/src/main/res/values/themes.xml                 |   9 +
+ app/src/main/res/xml/backup_rules.xml              |  13 ++
+ app/src/main/res/xml/data_extraction_rules.xml     |  19 ++
+ .../ExampleUnitTest.kt                             |  17 ++
+ build.gradle.kts                                   |   4 +
+ gradle.properties                                  |  19 ++
+ gradle/gradle-daemon-jvm.properties                |  12 +
+ gradle/libs.versions.toml                          |  24 ++
+ gradle/wrapper/gradle-wrapper.jar                  | Bin 0 -> 45457 bytes
+ gradle/wrapper/gradle-wrapper.properties           |   9 +
+ gradlew                                            | 251 +++++++++++++++++++++
+ gradlew.bat                                        |  94 ++++++++
+ local.properties                                   |  10 +
+ settings.gradle.kts                                |  26 +++
+ 38 files changed, 879 insertions(+)
+
+commit a8ca8012d6c789e54301fc7d02fc3001a8727f8f
+Author:     Lê Thị Trúc Hạ (2415053122314) <2415053122314@fdt.ute.udn.vn>
+AuthorDate: Tue Dec 1 07:27:56 2026 +0700
+Commit:     Lê Thị Trúc Hạ (2415053122314) <2415053122314@fdt.ute.udn.vn>
+CommitDate: Tue Dec 1 07:27:56 2026 +0700
+
+    FDT Agent: Initialized local project repository
+
+ .gitignore | 10 ++++++++++
+ 1 file changed, 10 insertions(+)
+
